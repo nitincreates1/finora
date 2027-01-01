@@ -1,0 +1,4 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="expense" android:enabled="true" android:icon="@drawable/ic_plus" android:shortcutShortLabel="@string/add_transaction"><intent android:action="android.intent.action.VIEW" android:targetPackage="com.nitincreates.finora" android:targetClass="com.nitincreates.finora.MainActivity" android:data="finora://add" /></shortcut>
+    <shortcut android:shortcutId="assistant" android:enabled="true" android:icon="@drawable/ic_plus" android:shortcutShortLabel="@string/assistant"><intent android:action="android.intent.action.VIEW" android:targetPackage="com.nitincreates.finora" android:targetClass="com.nitincreates.finora.MainActivity" android:data="finora://assistant" /></shortcut>
+</shortcuts>

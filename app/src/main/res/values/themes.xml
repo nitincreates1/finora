@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.Finora" parent="Theme.AppCompat.DayNight.NoActionBar"><item name="android:windowBackground">@color/start_bg</item><item name="android:statusBarColor">@android:color/transparent</item><item name="android:navigationBarColor">@android:color/transparent</item></style>
+    <style name="Theme.Finora.Start" parent="Theme.SplashScreen"><item name="windowSplashScreenBackground">@color/start_bg</item><item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item><item name="postSplashScreenTheme">@style/Theme.Finora</item></style>
+</resources>
